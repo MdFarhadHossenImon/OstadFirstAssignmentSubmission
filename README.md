@@ -9,6 +9,8 @@
 ![Codeforces](https://img.shields.io/badge/Codeforces-Div.%202-1F8ACB?logo=codeforces&logoColor=white)
 ![Ostad](https://img.shields.io/badge/Course-Ostad%20Flutter-00B894)
 
+### 🚀 [Open the live demo](https://mdfarhadhossenimon.netlify.app/dart-assignment/)
+
 </div>
 
 ---
@@ -17,8 +19,8 @@
 
 | # | Task | File(s) | Concepts |
 |---|---|---|---|
-| 1 | 🚗 **Car Details** | `.idea/CarDetails/CarProperties.dart`, `.idea/CarDetails/main.dart` | Classes, constructors, static members, methods |
-| 2 | 💡 **Codeforces: minimum bulbs** | `CodeForcesContestDiv2P.2` | Binary search, math, standard input |
+| 1 | 🚗 **Car Details** | `lib/car.dart`, `lib/car_details.dart`, `bin/car_details.dart` | Classes, constructors, static members, methods |
+| 2 | 💡 **Codeforces: minimum bulbs** | `lib/min_bulbs.dart`, `bin/bulbs.dart` | Binary search, math, standard input |
 
 ---
 
@@ -57,8 +59,8 @@ Total number of Car objects created: 3
 **Run it**
 
 ```bash
-cd .idea/CarDetails
-dart run main.dart
+dart pub get
+dart run bin/car_details.dart
 ```
 
 ---
@@ -86,8 +88,7 @@ int minBulbs(int k) {
 **Run it**
 
 ```bash
-cp CodeForcesContestDiv2P.2 bulbs.dart   # the file has no .dart extension
-dart run bulbs.dart
+dart run bin/bulbs.dart
 # input
 3
 1
@@ -102,6 +103,8 @@ dart run bulbs.dart
 ⏱️ **Complexity:** `O(log k)` per test case.
 
 ---
+
+The web page in `web/` shows both tasks. The first versions I submitted are still in `.idea/CarDetails` and `CodeForcesContestDiv2P.2`.
 
 ## 🛠️ Requirements
 

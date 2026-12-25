@@ -1,0 +1,10 @@
+name: ostad_first_assignment
+description: "First Dart assignment for the Ostad Flutter course."
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  web: ^1.1.0
